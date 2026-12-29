@@ -60,6 +60,51 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* Modern outline icon system */
+:root{
+  --icon-primary:#5267d8;
+  --icon-secondary:#0f9f9a;
+  --icon-accent:#c05acb;
+  --icon-warm:#e18a45;
+  --icon-neutral:#64748b;
+}
+.fa-solid{
+  -webkit-text-fill-color:transparent;
+  -webkit-text-stroke:1.15px currentColor;
+}
+.brand i{color:#fff;background:linear-gradient(135deg,#586ee8,#17aaa1)}
+.icon-btn{color:var(--icon-primary);transition:background .2s,color .2s,border-color .2s,transform .2s}
+.icon-btn:hover{color:#fff;background:linear-gradient(135deg,#586ee8,#17aaa1);border-color:transparent}
+.icon-btn .count{ -webkit-text-fill-color:#fff;-webkit-text-stroke:0 }
+.benefit:nth-child(1) i{color:#287fc7;background:#eaf4ff}
+.benefit:nth-child(2) i{color:#0b9b88;background:#e7f8f3}
+.benefit:nth-child(3) i{color:#8a5bd4;background:#f2ecff}
+.benefit:nth-child(4) i{color:#d17a35;background:#fff3e6}
+.category:nth-child(1) i{color:#4775d1;background:#edf3ff}
+.category:nth-child(2) i{color:#168f9c;background:#e8f8fa}
+.category:nth-child(3) i{color:#9a61c9;background:#f5edfb}
+.category:nth-child(4) i{color:#27956e;background:#eaf7ef}
+.category:nth-child(5) i{color:#d16b83;background:#fff0f3}
+.category:nth-child(6) i{color:#c18431;background:#fff6e8}
+.category:hover i{filter:saturate(1.15);transform:translateY(-2px)}
+.wish{color:#64748b}
+.wish.on{color:#d85b83}
+.rating{color:#d69a32}
+.offer-cta i,.btn i{color:currentColor}
+html[data-theme="dark"] .icon-btn{color:#aab8ff}
+html[data-theme="dark"] .icon-btn:hover{color:#fff;background:linear-gradient(135deg,#586ee8,#17aaa1)}
+html[data-theme="dark"] .benefit:nth-child(1) i{color:#8bbcff;background:#25364c}
+html[data-theme="dark"] .benefit:nth-child(2) i{color:#71d8c5;background:#203c39}
+html[data-theme="dark"] .benefit:nth-child(3) i{color:#c4a2ff;background:#342b49}
+html[data-theme="dark"] .benefit:nth-child(4) i{color:#ffc18a;background:#453528}
+html[data-theme="dark"] .category:nth-child(1) i{color:#a9c4ff;background:#27364d}
+html[data-theme="dark"] .category:nth-child(2) i{color:#80dce3;background:#203c42}
+html[data-theme="dark"] .category:nth-child(3) i{color:#d2a7f0;background:#3b2e49}
+html[data-theme="dark"] .category:nth-child(4) i{color:#8ddbb2;background:#243d34}
+html[data-theme="dark"] .category:nth-child(5) i{color:#ffadbf;background:#472d38}
+html[data-theme="dark"] .category:nth-child(6) i{color:#ffd18b;background:#493b29}
+
 </style>
 </head>
 <body>
